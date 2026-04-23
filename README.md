@@ -20,7 +20,6 @@ Final-year Computer Science student at LUMS with a focus on Full-Stack Developme
 
 ### Education
 * **Bachelor of Science in Computer Science** | Lahore University of Management Sciences (LUMS)
-    * **CGPA:** 3.06
     * **Expected Graduation:** June 2026
     * **Relevant Coursework:** Introduction to Artificial Intelligence, Machine Learning, Deep Learning, Statistics and Data Analytics
 
